@@ -1,0 +1,37 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../../../api-gateway"
+		},
+		{
+			"path": "../../../../../../../../PRUEBA"
+		},
+		{
+			"path": "../../../../../../../../service-comprobante"
+		},
+		{
+			"path": "../../../../../../../../service-direccion"
+		},
+		{
+			"path": "../../../../../../.."
+		},
+		{
+			"path": "../../../../../../../../service-eventos"
+		},
+		{
+			"path": "../../../../../../../../service-inventario"
+		},
+		{
+			"path": "../../../../../../../../service-mascota"
+		},
+		{
+			"path": "../../../../../../../../service-notificaciones"
+		},
+		{
+			"path": "../../../../../../../../service-sucursal"
+		},
+		{
+			"path": "../../../../../../../../service-usuario"
+		}
+	]
+}
